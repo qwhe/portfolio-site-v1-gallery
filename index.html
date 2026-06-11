@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>周游 JERO.ZHOU — 资深视觉设计师 · 高端礼盒与衍生品设计</title>
-<meta name="description" content="周游，13 年经验资深视觉设计师，专注高端礼盒与品牌衍生品全案设计，服务腾讯、百度、蚂蚁金服、字节跳动等品牌。">
+<title>周游 JERO.ZHOU — 资深视觉设计师作品集</title>
+<meta name="description" content="周游，13 年经验资深视觉设计师。高端礼盒、品牌衍生品、IP 产品、3D 渲染与视觉全案，从概念推进到可验收的大货。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
@@ -12,241 +12,285 @@
 </head>
 <body>
 
-<!-- 顶部导航 -->
 <header class="nav">
-  <div class="nav-inner">
-    <a class="nav-logo" href="#top">JERO<span>.</span>ZHOU</a>
-    <nav class="nav-links">
-      <a href="#works">作品</a>
-      <a href="#about">关于</a>
-      <a href="#experience">经历</a>
-      <a href="#contact">联系</a>
-    </nav>
-  </div>
+  <a class="nav-logo" href="#top">JERO<span>.</span>ZHOU</a>
+  <nav class="nav-links" aria-label="页面导航">
+    <a href="#positioning">定位</a>
+    <a href="#capabilities">能力</a>
+    <a href="#works">项目</a>
+    <a href="#archive">档案</a>
+    <a href="#contact">联系</a>
+  </nav>
 </header>
 
-<!-- 首屏 -->
-<section class="hero" id="top">
-  <div class="container">
-    <p class="hero-eyebrow reveal">PORTFOLIO — SENIOR VISUAL DESIGNER</p>
-    <h1 class="hero-name reveal">周游<span class="hero-name-en">Jero Zhou</span></h1>
-    <p class="hero-tagline reveal">专注高端礼盒与品牌衍生品全案设计 —— 从一个概念，到七十万件实物。</p>
-    <div class="hero-stats reveal">
-      <div class="stat">
-        <span class="stat-num">13</span>
-        <span class="stat-label">年设计经验</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">73<em>万+</em></span>
-        <span class="stat-label">产品落地件数</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">1705<em>万+</em></span>
-        <span class="stat-label">累计产值（元）</span>
-      </div>
+<main id="top">
+  <section class="hero">
+    <canvas class="ink-canvas" aria-hidden="true"></canvas>
+    <div class="hero-art" aria-label="代表项目矩阵">
+      <button class="hero-tile hero-tile-stage project-link" type="button" data-project="archiveStage">
+        <img src="assets/img/stage-trophy.jpg" alt="舞台奖杯项目">
+        <span>舞台与仪式物件</span>
+      </button>
+      <button class="hero-tile hero-tile-moon project-link" type="button" data-project="mooncake">
+        <img src="assets/img/mooncake-2022.jpg" alt="天外来物中秋礼盒">
+        <span>礼盒全案</span>
+      </button>
+      <button class="hero-tile hero-tile-ip project-link" type="button" data-project="xiaodu">
+        <img src="assets/img/xiaodu-robots.jpg" alt="小度熊 IP 衍生">
+        <span>IP 产品化</span>
+      </button>
+      <button class="hero-tile hero-tile-product project-link" type="button" data-project="archiveDevices">
+        <img src="assets/img/archive/archive-product-devices-and-ip.jpg" alt="IP 与设备化产品档案">
+        <span>3C 与产品外观</span>
+      </button>
+      <button class="hero-tile hero-tile-object project-link" type="button" data-project="antfu">
+        <img src="assets/img/antfu-2020.jpg" alt="福高端商务摆件">
+        <span>商务摆件</span>
+      </button>
+      <button class="hero-tile hero-tile-practice project-link" type="button" data-project="practice">
+        <img src="assets/img/practice-strip.jpg" alt="拟物绘画与材质练习">
+        <span>材质与观察力</span>
+      </button>
     </div>
-    <div class="hero-scroll reveal"><span></span>向下滚动</div>
-  </div>
-</section>
-
-<!-- 精选作品 -->
-<section class="works" id="works">
-  <div class="container">
-    <div class="section-head reveal">
-      <h2>精选作品</h2>
-      <p>Selected Works · 2015 — 2023</p>
+    <div class="hero-copy reveal">
+      <p class="hero-signature">周游 <span>Jero Zhou</span></p>
+      <p class="eyebrow">Composite Creative Product Designer</p>
+      <h1><b>把创意做成</b><b>能被拿起、</b><b>使用并交付</b><b>的产品。</b></h1>
+      <p class="hero-lead">礼盒、IP、3C、摆件、活动物料和数字视觉，不是风格分散，而是同一套判断力在不同介质里的落地。</p>
+      <div class="hero-claim">从概念、选品、视觉系统到打样监修和大货验收：我关心的是设计最后能不能成立。</div>
     </div>
-
-    <article class="work reveal">
-      <figure class="work-media">
-        <img src="assets/img/mooncake-2022.jpg" alt="「天外来物」易车 2022 中秋礼盒" loading="lazy">
-      </figure>
-      <div class="work-info">
-        <span class="work-index">01</span>
-        <h3>「天外来物」中秋礼盒</h3>
-        <p class="work-meta">易车 · 2022 · 节日礼盒全案</p>
-        <p class="work-desc">以「陨石与月球」为概念的中秋礼盒。从创意提案、选品、文案到打样与量产全程主导，包装与月饼造型构成完整的太空叙事。</p>
-      </div>
-    </article>
-
-    <article class="work reveal">
-      <figure class="work-media">
-        <img src="assets/img/newyear-2023.jpg" alt="「吉祥如易」易车 2023 新年礼盒" loading="lazy">
-      </figure>
-      <div class="work-info">
-        <span class="work-index">02</span>
-        <h3>「吉祥如易」新年礼盒</h3>
-        <p class="work-meta">易车 · 2023 · 节日礼盒 / 插画系统</p>
-        <p class="work-desc">国潮门楼主视觉插画体系，自礼盒延展至手提袋、红包与周边物料；红蓝撞色在传统年味中保留品牌识别。</p>
-      </div>
-    </article>
-
-    <article class="work reveal">
-      <figure class="work-media">
-        <img src="assets/img/antfu-2020.jpg" alt="蚂蚁金服「福」高端商务摆件" loading="lazy">
-      </figure>
-      <div class="work-info">
-        <span class="work-index">03</span>
-        <h3>「福」高端商务摆件</h3>
-        <p class="work-meta">蚂蚁金服 · 2020 · 高端定制</p>
-        <p class="work-desc">将手写「福」字与水墨山水、蚂蚁行迹融合于鎏金圆框之中，配以同语境的品牌礼盒——每个人都值得被认真对待。</p>
-      </div>
-    </article>
-
-    <article class="work reveal">
-      <figure class="work-media">
-        <img src="assets/img/wechat-incense-2018.jpg" alt="腾讯云朵香插高端礼盒" loading="lazy">
-      </figure>
-      <div class="work-info">
-        <span class="work-index">04</span>
-        <h3>云朵香插</h3>
-        <p class="work-meta">腾讯 · 2018 · 高端定制</p>
-        <p class="work-desc">将微信对话气泡 LOGO 立体化为铜质香插，金属曲线与黑金礼盒相衬，让科技品牌拥有一件可以慢下来的器物。</p>
-      </div>
-    </article>
-
-    <article class="work reveal">
-      <figure class="work-media">
-        <img src="assets/img/dragon-zongzi-2015.jpg" alt="百度龙舟粽盒高端礼盒" loading="lazy">
-      </figure>
-      <div class="work-info">
-        <span class="work-index">05</span>
-        <h3>「粽寻他千百度」龙舟粽盒</h3>
-        <p class="work-meta">百度 · 2015 · 礼盒 / 结构设计</p>
-        <p class="work-desc">木质龙舟结构的端午高端礼盒，鳞浪纹样插画层层展开如龙舟竞渡；结构、插画与文案均为原创定制。</p>
-      </div>
-    </article>
-
-    <article class="work reveal">
-      <figure class="work-media">
-        <img src="assets/img/powerbank-2021.jpg" alt="易小鲨太空舱充电宝" loading="lazy">
-      </figure>
-      <div class="work-info">
-        <span class="work-index">06</span>
-        <h3>易小鲨太空舱充电宝</h3>
-        <p class="work-meta">易车 · 2021 · IP 衍生品 / OME 定制</p>
-        <p class="work-desc">品牌 IP「易小鲨」融入太空舱造型的 3C 定制产品，从外观设计、评估到产线落地，让 IP 形象成为实用周边。</p>
-      </div>
-    </article>
-
-    <article class="work reveal">
-      <figure class="work-media">
-        <img src="assets/img/arctic-soda-2021.jpg" alt="易车×北冰洋限量版桔汁汽水" loading="lazy">
-      </figure>
-      <div class="work-info">
-        <span class="work-index">07</span>
-        <h3>易车 × 北冰洋限量汽水</h3>
-        <p class="work-meta">易车 × 北冰洋 · 2021 · 跨界联名</p>
-        <p class="work-desc">限量版桔汁汽水罐身设计，律动线条包裹品牌 IP 形象，三款配色构成活动现场的清爽视觉记忆点。</p>
-      </div>
-    </article>
-
-    <article class="work reveal">
-      <figure class="work-media">
-        <img src="assets/img/baidu-duanwu-2019.jpg" alt="百度「午林萌主」端午员工礼盒" loading="lazy">
-      </figure>
-      <div class="work-info">
-        <span class="work-index">08</span>
-        <h3>「午林萌主」端午礼盒</h3>
-        <p class="work-meta">百度 · 2019 · 礼盒 / 插画 IP</p>
-        <p class="work-desc">「功夫熊」主题原创插画贯穿翻盖式礼盒内外，配套迷你风扇等周边，是一套有故事感的端午员工礼。</p>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<!-- 关于 -->
-<section class="about" id="about">
-  <div class="container">
-    <div class="section-head reveal">
-      <h2>关于我</h2>
-      <p>About</p>
+    <div class="hero-proof reveal">
+      <div><strong>13</strong><span>年经验</span></div>
+      <div><strong>76</strong><span>SKU 落地</span></div>
+      <div><strong>73万+</strong><span>产品件数</span></div>
+      <div><strong>1705万+</strong><span>项目产值</span></div>
     </div>
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p class="about-lead">对设计有热情，乐于思考，有求知欲和好奇心。</p>
-        <p>担任过美术指导与设计总监，习惯站在项目全局视角思考与解决问题；在项目把控上有自己的逻辑方法，美感准确，对新事物能快速理解并应用。十三年间，我把数百个创意从草图推进到打样台，再送进流水线。</p>
-      </div>
-      <div class="about-side reveal">
-        <h4>能力领域</h4>
-        <ul class="ability-list">
-          <li>创意礼品全案设计</li>
-          <li>品牌 LOGO 与 VI 延展</li>
-          <li>平面设计 / 商业海报</li>
-          <li>3D 建模与渲染</li>
-          <li>UI 界面 / UE 交互</li>
-          <li>展览展示</li>
-          <li>品牌策划与文案</li>
-        </ul>
-      </div>
-    </div>
-    <div class="clients reveal">
-      <h4>曾服务品牌</h4>
-      <p class="clients-wall">腾讯 / 百度 / 蚂蚁金服 / 字节跳动 / 滴滴 / 新浪 / 度小满 / 搜狗 / 易车 / 北冰洋 / 索尼影业 / 小米 / 华为 / 宜家 / 马自达 / 讴歌 / FILA …</p>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- 经历 -->
-<section class="experience" id="experience">
-  <div class="container">
-    <div class="section-head reveal">
-      <h2>工作经历</h2>
-      <p>Experience</p>
-    </div>
-    <div class="timeline">
-      <div class="timeline-item reveal">
-        <div class="timeline-period">2021 — 2023</div>
-        <div class="timeline-body">
-          <h3>易车公司 <span>高级视觉设计师</span></h3>
-          <p>主导周边礼品从创意、选品、设计、打样到大货验收的全流程；推进项目品质把控与供应商管理，梳理工作流规范。任内产品落地 73 万+ 件、SKU 76 个、产值超 1705 万元。</p>
+  <section class="thesis" id="positioning">
+    <div class="container thesis-grid">
+      <p class="section-kicker reveal">01 定位 / Positioning</p>
+      <div class="thesis-copy reveal">
+        <h2>复合型创意产品设计师：把创意判断、产品意识和交付经验放在同一条工作线上。</h2>
+        <p>我的工作横跨礼盒包装、IP 衍生、3C 产品、商务摆件、活动物料、H5 与展陈视觉。它们看似分散，底层其实是同一件事：感受准确、逻辑有序、懂材质和工艺，并且能把方案推到交付。</p>
+        <div class="capability-intro" id="capabilities">
+          <span>02 能力地图 / Capability Map</span>
+          <p>不是把能力拆成标签，而是看一个命题能被转译到多少种介质里，并且仍然成立。</p>
         </div>
-      </div>
-      <div class="timeline-item reveal">
-        <div class="timeline-period">2014 — 2020</div>
-        <div class="timeline-body">
-          <h3>蓝桃文化股份有限公司 <span>资深设计师</span></h3>
-          <p>负责各大互联网公司节日礼品的创意、设计、投标、监修与出货全链路，及 IP 衍生品的创意出品；服务百度、腾讯、滴滴、蚂蚁金服、新浪等客户的高端礼赠项目。</p>
-        </div>
-      </div>
-      <div class="timeline-item reveal">
-        <div class="timeline-period">2009 — 2013</div>
-        <div class="timeline-body">
-          <h3>西典展览展示有限公司 <span>高级平面设计师 / 设计组长</span></h3>
-          <p>负责展馆平面设计与执行、标书策划制作；参与中国人民抗日战争纪念馆、北京军事图书馆、永城汉文化博物馆等主题展馆项目。</p>
+        <div class="capability-map">
+          <div><span>01</span><strong>礼盒包装</strong><p>主题、结构、插画、文案、物料与开箱体验。</p></div>
+          <div><span>02</span><strong>IP 衍生</strong><p>角色气质、比例、材质、收藏感与生产可行性。</p></div>
+          <div><span>03</span><strong>3C / 产品</strong><p>功能载体、外观语言、使用场景和供应链限制。</p></div>
+          <div><span>04</span><strong>商务摆件</strong><p>纪念性、仪式感、材质分量和品牌礼仪。</p></div>
+          <div><span>05</span><strong>活动 / H5 / 展陈</strong><p>传播现场、信息秩序、互动体验和视觉延展。</p></div>
+          <div><span>06</span><strong>材质观察</strong><p>拟物练习沉淀光影、结构、质感和细节判断。</p></div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- 联系 -->
-<section class="contact" id="contact">
-  <div class="container">
-    <div class="section-head reveal">
-      <h2>联系我</h2>
-      <p>Contact</p>
-    </div>
-    <div class="contact-body reveal">
-      <a class="contact-mail" href="mailto:qwhe@foxmail.com">qwhe@foxmail.com</a>
-      <div class="contact-rows">
-        <div class="contact-row"><span>电话</span>185 0122 5561</div>
-        <div class="contact-row"><span>微信</span>qwhe123</div>
-        <div class="contact-row"><span>坐标</span>北京 · 朝阳</div>
+  <section class="works" id="works">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker">03 代表项目 / Selected Evidence</p>
+        <h2>代表作按能力类型展开：不是一种风格的重复，而是同一套判断力在不同产品里的验证。</h2>
       </div>
-      <div class="contact-links">
-        <a href="https://mashang.zcool.com.cn/" target="_blank" rel="noopener">站酷 ZCOOL ↗</a>
-        <a href="https://www.behance.net/zhouyou" target="_blank" rel="noopener">Behance ↗</a>
+
+      <div class="work-chapter reveal">
+        <span>Chapter 01</span>
+        <h3>礼盒系统：把节日、品牌和开箱体验做成完整叙事。</h3>
+      </div>
+      <button class="feature-work feature-work-large reveal project-link" type="button" data-project="mooncake">
+        <figure><img src="assets/img/mooncake-2022.jpg" alt="易车 2022 天外来物中秋礼盒"></figure>
+        <div class="feature-copy">
+          <span>礼盒系统 · 全案叙事</span>
+          <h3>「天外来物」中秋礼盒</h3>
+          <p>把陨石、月球、宇宙探索变成可触摸的礼盒体验。概念、包装、选品、文案与量产推进形成一个完整系统。</p>
+          <dl>
+            <div><dt>客户</dt><dd>易车 · 2022</dd></div>
+            <div><dt>能力</dt><dd>节日礼盒全案 / 结构与视觉 / 打样监修</dd></div>
+          </dl>
+          <em>查看项目细节</em>
+        </div>
+      </button>
+
+      <div class="work-chapter reveal">
+        <span>Chapter 02-04</span>
+        <h3>从礼盒到器物、IP 和生活方式周边：同一套判断力跨介质工作。</h3>
+      </div>
+      <div class="work-grid">
+        <button class="work-card reveal project-link" type="button" data-project="tencentMoon">
+          <img src="assets/img/tencent-moon-2021.jpg" alt="腾讯 2021 中秋礼盒">
+          <span>礼盒系统 · 品牌礼赠</span>
+          <h3>「桂为伴 脆相随」</h3>
+          <p>腾讯中秋礼盒，以月、桂、脆点心形成完整礼赠场景。</p>
+        </button>
+        <button class="work-card reveal project-link" type="button" data-project="antfu">
+          <img src="assets/img/antfu-2020.jpg" alt="蚂蚁金服福摆件">
+          <span>商务摆件 · 高端定制</span>
+          <h3>「福」高端摆件</h3>
+          <p>把手写福字、水墨山水和品牌祝福压缩进一件可陈列的商务礼物。</p>
+        </button>
+        <button class="work-card reveal project-link" type="button" data-project="baiduDragon">
+          <img src="assets/img/baidu-dragon-2020.jpg" alt="百度飞龙在天端午礼盒">
+          <span>礼盒系统 · 传统重构</span>
+          <h3>「飞龙在天」</h3>
+          <p>端午礼盒不只做节日符号，而是用结构、插画和打开方式建立仪式感。</p>
+        </button>
+        <button class="work-card reveal project-link" type="button" data-project="wechatIncense">
+          <img src="assets/img/wechat-incense-2018.jpg" alt="腾讯云朵香插">
+          <span>商务摆件 · 符号转译</span>
+          <h3>云朵香插</h3>
+          <p>将微信气泡转化为铜质香插，让互联网品牌拥有慢下来的一件器物。</p>
+        </button>
+        <button class="work-card reveal project-link" type="button" data-project="frisbee">
+          <img src="assets/img/frisbee-2022.jpg" alt="转速系列飞盘">
+          <span>产品周边 · 生活方式</span>
+          <h3>「转速系列」飞盘</h3>
+          <p>把汽车、速度和户外运动融合成活动现场可传播、可使用的产品。</p>
+        </button>
+        <button class="work-card reveal project-link" type="button" data-project="xiaodu">
+          <img src="assets/img/xiaodu-robots.jpg" alt="百度小度熊衍生品">
+          <span>IP 衍生 · 产品化</span>
+          <h3>小度熊衍生</h3>
+          <p>从角色气质到材质、比例、表情和生产限制，完成 IP 的产品落地。</p>
+        </button>
       </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <section class="stage">
+    <img src="assets/img/stage-trophy.jpg" alt="综艺舞台奖杯时刻">
+    <div class="stage-copy reveal">
+      <p class="section-kicker">Proof In Public</p>
+      <h2>作品不是停在提案页里，它会出现在舞台、客户手上和真实传播现场。</h2>
+    </div>
+  </section>
+
+  <section class="archive" id="archive">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker">04 项目档案墙 / Project Archive</p>
+        <h2>项目档案墙展示产出密度：不同客户、不同介质、不同预算下的连续交付。</h2>
+      </div>
+      <div class="archive-grid">
+        <button class="archive-item tall reveal project-link" type="button" data-project="archiveFestival"><img src="assets/img/archive/archive-gift-festival-series.jpg" alt="节日礼盒项目档案"><span>节日礼盒系统</span></button>
+        <button class="archive-item reveal project-link" type="button" data-project="archiveAwards"><img src="assets/img/archive/archive-product-awards.jpg" alt="奖杯与摆件项目档案"><span>奖杯与商务摆件</span></button>
+        <button class="archive-item reveal project-link" type="button" data-project="archiveTech"><img src="assets/img/archive/archive-gift-tech-clients.jpg" alt="科技客户礼品档案"><span>科技客户礼赠</span></button>
+        <button class="archive-item wide reveal project-link" type="button" data-project="archiveStage"><img src="assets/img/archive/archive-product-stage-and-objects.jpg" alt="舞台与物件项目档案"><span>公开场景与仪式物件</span></button>
+        <button class="archive-item reveal project-link" type="button" data-project="archiveDevices"><img src="assets/img/archive/archive-product-devices-and-ip.jpg" alt="IP 和设备项目档案"><span>IP 与设备化产品</span></button>
+        <button class="archive-item reveal project-link" type="button" data-project="archiveCrossover"><img src="assets/img/archive/archive-gift-ip-and-crossover.jpg" alt="IP 和跨界礼品档案"><span>IP 跨界与联名</span></button>
+        <button class="archive-item wide reveal project-link" type="button" data-project="archiveRed"><img src="assets/img/archive/archive-gift-red-set.jpg" alt="新年礼品项目档案"><span>新年礼赠与品牌物料</span></button>
+        <button class="archive-item reveal project-link" type="button" data-project="archiveGame"><img src="assets/img/archive/archive-product-game-and-calendar.jpg" alt="游戏和日历产品档案"><span>游戏 IP 与桌面产品</span></button>
+      </div>
+      <p class="archive-note reveal">部分项目来自旧作品集档案，保留了当时的版式记录，用来展示项目覆盖面和真实产出密度。</p>
+    </div>
+  </section>
+
+  <section class="profile" id="profile">
+    <div class="container profile-grid">
+      <div class="profile-copy reveal">
+        <p class="section-kicker">05 方法论与性格画像 / Designer Profile</p>
+        <h2>准确、好奇、能纠错，也能把复杂项目往前推。</h2>
+        <p>我的优势不是一种固定视觉风格，而是一套工作方式：先抓准确感受，再建立逻辑秩序，用多元认知寻找 N+1 的解法。对新东西保持好奇，对细节保持苛刻，对结果保持负责。</p>
+      </div>
+      <div class="trait-board reveal">
+        <div><strong>感受准确</strong><span>Perceptual</span></div>
+        <div><strong>自我驱动</strong><span>Self-Motivated</span></div>
+        <div><strong>逻辑有序</strong><span>Rationality</span></div>
+        <div><strong>多元认知</strong><span>Cognitive Diversity</span></div>
+        <div><strong>N+1 解法</strong><span>Unexpected but Reasonable</span></div>
+      </div>
+    </div>
+    <figure class="practice reveal">
+      <img src="assets/img/practice-strip.jpg" alt="周游拟物绘画练习">
+      <figcaption>好奇心的旁证：拟物绘画练习不是“业余爱好展示”，而是对材质、光影、结构和观察力的长期训练。</figcaption>
+    </figure>
+  </section>
+
+  <section class="method">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker">05B 方法 / How I Work</p>
+        <h2>从创意到大货，我关心的是每一步能不能落地。</h2>
+      </div>
+      <ol class="method-steps">
+        <li class="reveal"><span>01</span><strong>概念判断</strong><p>先确认品牌要传达的情绪、对象和使用场景。</p></li>
+        <li class="reveal"><span>02</span><strong>视觉系统</strong><p>让包装、插画、结构、物料和文案说同一种语言。</p></li>
+        <li class="reveal"><span>03</span><strong>选品与结构</strong><p>把“好看”转成成本、材质、尺寸、开合与运输问题。</p></li>
+        <li class="reveal"><span>04</span><strong>打样监修</strong><p>在样品阶段修正色差、工艺、比例和触感。</p></li>
+        <li class="reveal"><span>05</span><strong>供应链对接</strong><p>和工厂、供应商、客户一起把方案推到可生产状态。</p></li>
+        <li class="reveal"><span>06</span><strong>量产验收</strong><p>最后交付的不是概念图，而是稳定、完整、可验收的实物。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-kicker">06 经历 / Experience</p>
+        <h2>从展览、广告到互联网礼赠，我的履历一直在扩展设计的边界。</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal"><span>2021 — 2023</span><h3>易车公司 · 高级视觉设计师</h3><p>主导周边礼品从创意、选品、设计、打样到大货验收的全流程，任内落地 76 SKU、73 万+ 件产品。</p></div>
+        <div class="timeline-item reveal"><span>2014 — 2020</span><h3>蓝桃文化 · 资深美指 / 设计总监</h3><p>服务百度、腾讯、滴滴、蚂蚁金服、新浪等互联网客户，负责节日礼品、IP 衍生、投标、监修与出货。</p></div>
+        <div class="timeline-item reveal"><span>2009 — 2013</span><h3>西典展览展示 · 平面设计组长</h3><p>参与纪念馆、图书馆、博物馆等展陈项目，形成对叙事空间、信息组织和执行细节的敏感度。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <p class="section-kicker">06 联系 / Contact</p>
+        <h2>需要一个能把想法做成实物的人，可以联系我。</h2>
+      </div>
+      <div class="contact-actions reveal">
+        <a class="contact-mail" href="mailto:qwhe@foxmail.com">qwhe@foxmail.com</a>
+        <p>北京 · 朝阳 / Senior Visual Designer</p>
+        <div class="contact-links">
+          <a href="https://mashang.zcool.com.cn/" target="_blank" rel="noopener">站酷 ZCOOL</a>
+          <a href="https://www.behance.net/zhouyou" target="_blank" rel="noopener">Behance</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="project-modal" aria-hidden="true">
+  <div class="project-modal-backdrop" data-close-project></div>
+  <section class="project-panel" role="dialog" aria-modal="true" aria-labelledby="project-title">
+    <button class="project-close" type="button" data-close-project aria-label="关闭项目详情">×</button>
+    <div class="project-panel-media">
+      <img id="project-image" src="" alt="">
+    </div>
+    <div class="project-panel-copy">
+      <p class="section-kicker" id="project-meta"></p>
+      <h2 id="project-title"></h2>
+      <div class="project-detail-grid">
+        <div>
+          <span>项目背景</span>
+          <p id="project-summary"></p>
+        </div>
+        <div>
+          <span>项目角色</span>
+          <p id="project-role"></p>
+        </div>
+        <div>
+          <span>解决问题</span>
+          <p id="project-problem"></p>
+        </div>
+        <div>
+          <span>能力证据</span>
+          <p id="project-proof"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
 
 <footer class="footer">
-  <div class="container">
-    <p>© 2024 Jero Zhou · 周游 — Senior Visual Designer</p>
-  </div>
+  <p>© 2026 Jero Zhou · 周游</p>
 </footer>
 
 <script src="script.js"></script>
